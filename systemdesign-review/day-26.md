@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 26 · AI Agent 系统设计"
+title: "Day 26 · 扩展性与故障处理复盘"
 permalink: /systemdesign-review/day-26/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 4 周 · 模拟面试
+第 3 阶段 · Senior 深度
 
 ## 学习笔记
 

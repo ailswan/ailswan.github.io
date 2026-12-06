@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 14 · File Storage / Object Storage"
+title: "Day 14 · Rate Limiter"
 permalink: /systemdesign-review/day-14/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 2 周 · 经典题型
+第 2 阶段 · 经典题型
 
 ## 学习笔记
 

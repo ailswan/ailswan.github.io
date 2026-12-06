@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 09 · URL Shortener"
+title: "Day 09 · Load Balancer 与 Cache"
 permalink: /systemdesign-review/day-09/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 2 周 · 经典题型
+第 1 阶段 · 基础框架
 
 ## 学习笔记
 

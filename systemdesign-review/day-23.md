@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 23 · 45 分钟限时设计（一）"
+title: "Day 23 · Distributed Transactions"
 permalink: /systemdesign-review/day-23/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 4 周 · 模拟面试
+第 3 阶段 · Senior 深度
 
 ## 学习笔记
 

@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 24 · 复盘遗漏的需求和技术取舍"
+title: "Day 24 · Multi-region、Disaster Recovery"
 permalink: /systemdesign-review/day-24/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 4 周 · 模拟面试
+第 3 阶段 · Senior 深度
 
 ## 学习笔记
 

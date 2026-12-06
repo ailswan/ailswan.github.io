@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 28 · 45 分钟限时设计（二）"
+title: "Day 28 · 复盘遗漏的需求和技术取舍"
 permalink: /systemdesign-review/day-28/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 4 周 · 模拟面试
+第 4 阶段 · 模拟面试
 
 ## 学习笔记
 

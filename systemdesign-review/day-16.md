@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 16 · Kafka / Event-driven Architecture"
+title: "Day 16 · Chat / Messaging"
 permalink: /systemdesign-review/day-16/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 3 周 · Senior 深度
+第 2 阶段 · 经典题型
 
 ## 学习笔记
 

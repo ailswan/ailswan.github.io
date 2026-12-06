@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 10 · Rate Limiter"
+title: "Day 10 · Database 与 Queue"
 permalink: /systemdesign-review/day-10/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 2 周 · 经典题型
+第 1 阶段 · 基础框架
 
 ## 学习笔记
 

@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Day 21 · Observability、Capacity Planning"
+title: "Day 21 · Sharding、Replication、Consistency"
 permalink: /systemdesign-review/day-21/
 ---
 
 [← 返回每日笔记目录]({{ "/systemdesign-review/" | relative_url }})
 
-第 3 周 · Senior 深度
+第 3 阶段 · Senior 深度
 
 ## 学习笔记
 
